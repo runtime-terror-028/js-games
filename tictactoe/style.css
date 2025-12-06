@@ -1,0 +1,91 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+#cell_container {
+	background-color: green;
+	display: grid;
+	grid-template-columns: repeat(3, 80px);
+	grid-template-rows: repeat(3, 80px);
+	gap: 5px;
+}
+
+.cell {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: gray;
+	cursor: pointer;
+	transition: all ease-in-out 200ms;
+}
+
+.cell:hover {
+	transform: scale(1.05);
+}
+
+.cell:active {
+	transform: scale(0.95);
+}
+
+#btn_start {
+	width: 60%;
+	height: 30px;
+	cursor: pointer;
+	background: rgba(3, 3, 3, 0.2);
+	border-radius: 5px;
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(5px);
+	-webkit-backdrop-filter: blur(5px);
+	border: 1px solid rgba(3, 3, 3, 0.3);
+	transition: 300ms;
+}
+
+#btn_start:hover {
+	transform: scale(1.05);
+}
+
+/* Player selection */
+#window_player_selector {
+	border: solid black 1px;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	height: 300px;
+	width: 450px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 15px;
+}
+
+#player_selector_container input {
+	text-align: center;
+	height: 30px;
+}
+
+#player_selector {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+}
+
+#btn_start {
+	height: 30px;
+	cursor: pointer;
+}
+
+/* Play Again */
+#window_game_over {
+	border: solid black 1px;
+	width: 350px;
+	height: 200px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
